@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Comparativo de Notebooks</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Comparativo de Notebooks</h1>
+    <p>Escolha o melhor notebook com base no seu perfil ou da sua empresa.</p>
+  </header>
+   
+  <div class="filters">
+    <label for="profile-filter">Filtrar por perfil:</label>
+    <select id="profile-filter">
+      <option value="todos">Todos os perfis</option>
+      <option value="gamer">Gamer</option>
+      <option value="editor">Editor de Vídeo</option>
+      <option value="programador">Programador</option>
+      <option value="bi">Empresa de BI</option>
+      <option value="estudante">Estudante</option>
+      <option value="escritorio">Trabalho de Escritório</option>
+    </select>
+    <button id="compare-btn">Comparar Selecionados</button>
+  </div>
+
+
+<main>
+    <div id="comparison-table" class="hidden">
+      <h2>Comparação Detalhada</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Modelo</th>
+            <th>Processador</th>
+            <th>RAM</th>
+            <th>SSD</th>
+            <th>Tela</th>
+            <th>GPU</th>
+            <th>Sistema Operacional</th>
+          </tr>
+        </thead>
+        <tbody id="comparison-body">
+          <!-- Conteúdo gerado dinamicamente -->
+        </tbody>
+      </table>
+    </div>
+
+    <div id="notebooks-container" class="card-container">
+      <!-- Conteúdo gerado dinamicamente -->
+    </div>
+  </main>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
